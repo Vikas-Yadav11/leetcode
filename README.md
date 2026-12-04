@@ -68,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Vikas-Yadav11/leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/Vikas-Yadav11/leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0986-interval-list-intersections](https://github.com/Vikas-Yadav11/leetcode/tree/main/0986-interval-list-intersections/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Vikas-Yadav11/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -173,6 +174,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Vikas-Yadav11/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Vikas-Yadav11/leetcode/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Vikas-Yadav11/leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Vikas-Yadav11/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
