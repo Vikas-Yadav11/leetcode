@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1872-stone-game-viii](https://github.com/Vikas-Yadav11/leetcode/tree/main/1872-stone-game-viii/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Vikas-Yadav11/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/Vikas-Yadav11/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Vikas-Yadav11/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Vikas-Yadav11/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2798-number-of-employees-who-met-the-target](https://github.com/Vikas-Yadav11/leetcode/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Vikas-Yadav11/leetcode/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
@@ -151,6 +152,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0974-subarray-sums-divisible-by-k](https://github.com/Vikas-Yadav11/leetcode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/Vikas-Yadav11/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/Vikas-Yadav11/leetcode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Vikas-Yadav11/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Vikas-Yadav11/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Vikas-Yadav11/leetcode/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Vikas-Yadav11/leetcode/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
@@ -266,6 +268,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0258-add-digits](https://github.com/Vikas-Yadav11/leetcode/tree/main/0258-add-digits/) | Easy |
 | [0412-fizz-buzz](https://github.com/Vikas-Yadav11/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Vikas-Yadav11/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Vikas-Yadav11/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2974-minimum-number-game](https://github.com/Vikas-Yadav11/leetcode/tree/main/2974-minimum-number-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Vikas-Yadav11/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Number Theory
