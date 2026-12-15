@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Vikas-Yadav11/leetcode/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Vikas-Yadav11/leetcode/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1872-stone-game-viii](https://github.com/Vikas-Yadav11/leetcode/tree/main/1872-stone-game-viii/) | Hard |
+| [1992-find-all-groups-of-farmland](https://github.com/Vikas-Yadav11/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Vikas-Yadav11/leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Vikas-Yadav11/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/Vikas-Yadav11/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
@@ -363,6 +364,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0074-search-a-2d-matrix](https://github.com/Vikas-Yadav11/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vikas-Yadav11/leetcode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Vikas-Yadav11/leetcode/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Vikas-Yadav11/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Vikas-Yadav11/leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -449,6 +451,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vikas-Yadav11/leetcode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Vikas-Yadav11/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Vikas-Yadav11/leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/Vikas-Yadav11/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Vikas-Yadav11/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Vikas-Yadav11/leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 ## Binary Tree
@@ -490,6 +493,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0226-invert-binary-tree](https://github.com/Vikas-Yadav11/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Vikas-Yadav11/leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Vikas-Yadav11/leetcode/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Vikas-Yadav11/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
