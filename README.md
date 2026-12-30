@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1822-sign-of-the-product-of-an-array](https://github.com/Vikas-Yadav11/leetcode/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1872-stone-game-viii](https://github.com/Vikas-Yadav11/leetcode/tree/main/1872-stone-game-viii/) | Hard |
 | [1992-find-all-groups-of-farmland](https://github.com/Vikas-Yadav11/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Vikas-Yadav11/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Vikas-Yadav11/leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Vikas-Yadav11/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/Vikas-Yadav11/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -165,6 +166,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0974-subarray-sums-divisible-by-k](https://github.com/Vikas-Yadav11/leetcode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/Vikas-Yadav11/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/Vikas-Yadav11/leetcode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Vikas-Yadav11/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Vikas-Yadav11/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Vikas-Yadav11/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Vikas-Yadav11/leetcode/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
@@ -192,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1189-maximum-number-of-balloons](https://github.com/Vikas-Yadav11/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Vikas-Yadav11/leetcode/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Vikas-Yadav11/leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Vikas-Yadav11/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Vikas-Yadav11/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Vikas-Yadav11/leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Vikas-Yadav11/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -364,6 +367,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0692-top-k-frequent-words](https://github.com/Vikas-Yadav11/leetcode/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0767-reorganize-string](https://github.com/Vikas-Yadav11/leetcode/tree/main/0767-reorganize-string/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/Vikas-Yadav11/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Vikas-Yadav11/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vikas-Yadav11/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
